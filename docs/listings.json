@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-05 21:47 UTC",
-  "count": 395,
+  "last_updated": "2026-12-06 03:45 UTC",
+  "count": 390,
   "listings": [
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS",
@@ -2456,15 +2456,37 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "814 California #2 - Stunning 1x1 - Pets OK -Natural Light - Great Area",
+      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
       "price": "$4,340",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP"
+      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "400 Duboce@Church/Walk to Whole Foods + Safeway + Duboce Pk + MUNI!",
+      "price": "$4,340",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
+      "price": "$4,340",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo",
@@ -2500,15 +2522,37 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "814 California #2 - Stunning 1x1 - Pets OK -Natural Light - Great Area",
+      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
       "price": "$4,340",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP"
+      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "400 Duboce@Church/Walk to Whole Foods + Safeway + Duboce Pk + MUNI!",
+      "price": "$4,340",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
+      "price": "$4,340",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo",
@@ -2544,105 +2588,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "814 California #2 - Stunning 1x1 - Pets OK -Natural Light - Great Area",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "400 Duboce@Church/Walk to Whole Foods + Safeway + Duboce Pk + MUNI!",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "814 California #2 - Stunning 1x1 - Pets OK -Natural Light - Great Area",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/herCjBwT2q9E5Sy6W8dUmo"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "400 Duboce@Church/Walk to Whole Foods + Safeway + Duboce Pk + MUNI!",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-walk-to/bLpFs4E1QDp8Mif1GKyg5p"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/8MUvchmjarhdqsCsrfYi5U"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "814 California #2 - Stunning 1x1 - Pets OK -Natural Light - Great Area",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-california-stunning/oc9n1V6sYFkdRjEogtBYWP"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-fabulous-one-bedroom-with/bXuqaDd81pGzEd9LE863ND",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2916,6 +2861,17 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-updated-top-floor/pWE2NXXaGMdgGwjbVb3tyE"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
+      "price": "$4,495",
+      "sqft": "n/a",
+      "neighborhood": "Nob Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx",
@@ -2927,17 +2883,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
-      "price": "$4,495",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8",
@@ -2951,6 +2896,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
+      "price": "$4,495",
+      "sqft": "n/a",
+      "neighborhood": "Nob Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2960,17 +2916,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
-      "price": "$4,495",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8",
@@ -2984,6 +2929,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
+      "price": "$4,495",
+      "sqft": "n/a",
+      "neighborhood": "Nob Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2993,17 +2949,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
-      "price": "$4,495",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8",
@@ -3017,6 +2962,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
+      "price": "$4,495",
+      "sqft": "n/a",
+      "neighborhood": "Nob Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx",
       "source": "Craigslist",
       "type": "standard rental",
@@ -3026,17 +2982,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
-      "price": "$4,495",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8",
@@ -3050,6 +2995,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
+      "price": "$4,495",
+      "sqft": "n/a",
+      "neighborhood": "Nob Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/b9sw9BmPFHwJH9c9Z4hFA3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx",
       "source": "Craigslist",
       "type": "standard rental",
@@ -3059,17 +3015,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-br-hardwood-flr-built-in/1KrvBcjoURSZoVa4fuigPx"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI, MUNI, AND TRADER JOES FROM CLASSIC NOB HILL 1BD 1BA",
-      "price": "$4,495",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-and/ttFqPE1BchkZy6XsnwwyUX"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/s8xKvkvzC8nf7VC9dwGSP8",
@@ -4018,18 +3963,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1br-1ba-nob-hill-in-unit/k1cJsp6gj3B4XM57ynTR86"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1 Bedroom 1 Bath | Nob Hill | Bright Bay Windows + In-unit Laundry",
-      "price": "$4,895",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "WALK TO FIDI, MUNI, TRADER JOES FROM NOB HILL 1BD 1BA WITH W/D",
@@ -4037,29 +3971,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1 Bedroom 1 Bath | Nob Hill | Bright Bay Windows + In-unit Laundry",
-      "price": "$4,895",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI, MUNI, TRADER JOES FROM NOB HILL 1BD 1BA WITH W/D",
-      "price": "$4,895",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya",
@@ -4073,7 +3985,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "WALK TO FIDI, MUNI, TRADER JOES FROM NOB HILL 1BD 1BA WITH W/D",
@@ -4081,7 +3993,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya",
@@ -4095,7 +4007,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "WALK TO FIDI, MUNI, TRADER JOES FROM NOB HILL 1BD 1BA WITH W/D",
@@ -4103,7 +4015,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya",
@@ -4117,7 +4029,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "WALK TO FIDI, MUNI, TRADER JOES FROM NOB HILL 1BD 1BA WITH W/D",
@@ -4125,7 +4037,40 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cpaUqD3LWWbWFYsUEfXnrU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "1 Bedroom 1 Bath | Nob Hill | Bright Bay Windows + In-unit Laundry",
+      "price": "$4,895",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "WALK TO FIDI, MUNI, TRADER JOES FROM NOB HILL 1BD 1BA WITH W/D",
+      "price": "$4,895",
+      "sqft": "n/a",
+      "neighborhood": "Nob Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-muni-trader/cPcbQq19tNChjtGU8c9Eg1"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "1 Bedroom 1 Bath | Nob Hill | Bright Bay Windows + In-unit Laundry",
+      "price": "$4,895",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-bedroom-bath-nob-hill/hWP5EsXkheDMgy4ickZ7ya"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stockton-stunning-1x1/hAXt1BF6D9reXeDkTx1FuN",
