@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-08 03:23 UTC",
-  "count": 395,
+  "last_updated": "2026-12-08 08:03 UTC",
+  "count": 390,
   "listings": [
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-sublet-for-weeks/e6i9vAumtg81JBJj9kyu8Y",
@@ -2830,15 +2830,26 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
+      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
       "price": "$4,400",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2"
+      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
+      "price": "$4,400",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7",
@@ -2863,15 +2874,26 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
+      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
       "price": "$4,400",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2"
+      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
+      "price": "$4,400",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7",
@@ -2896,83 +2918,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/329CJpbdXfwTfbPNk3Dco7"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/hYj4WTHEXeFCXSKHT8DY46"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/gabgoZEuxWRTgjximm4YS2"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-top-floor/pWE2NXXaGMdgGwjbVb3tyE",
       "source": "Craigslist",
       "type": "standard rental",
@@ -4128,7 +4073,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-645-stockton-stunning-1x1/hAXt1BF6D9reXeDkTx1FuN"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "655 Stockton@California/Lovely Apt./W+D In Unit/Nice View/Near FIDI!",
@@ -4136,10 +4081,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "655 Stockton@California/Lovely Apt./W+D In Unit/Nice View/Near FIDI!",
@@ -4147,10 +4092,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "655 Stockton@California/Lovely Apt./W+D In Unit/Nice View/Near FIDI!",
@@ -4158,10 +4103,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "655 Stockton@California/Lovely Apt./W+D In Unit/Nice View/Near FIDI!",
@@ -4169,10 +4114,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "655 Stockton@California/Lovely Apt./W+D In Unit/Nice View/Near FIDI!",
@@ -4180,7 +4125,7 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/rFrFbcekWMTvgjqucqb2wz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-655-stocktoncalifornia/r2P91kxw85Liiwg31S69pv"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-coming-soon-walk-to-fidi/dFRSCZg6zKwQqDKFhQxMV2",
