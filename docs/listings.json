@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-11 06:59 UTC",
+  "last_updated": "2026-12-11 11:57 UTC",
   "count": 330,
   "listings": [
     {
@@ -718,6 +718,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/92YhBzwQHfwaB6Y6F8jujK"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
+      "price": "$3,700",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
       "source": "Craigslist",
       "type": "standard rental",
@@ -727,17 +738,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
@@ -762,6 +762,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/5GvfySHiDnAPcGj7pnTimL"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
+      "price": "$3,700",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
       "source": "Craigslist",
       "type": "standard rental",
@@ -771,17 +782,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
@@ -806,6 +806,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/5GvfySHiDnAPcGj7pnTimL"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
+      "price": "$3,700",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
       "source": "Craigslist",
       "type": "standard rental",
@@ -815,17 +826,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
@@ -850,6 +850,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/5GvfySHiDnAPcGj7pnTimL"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
+      "price": "$3,700",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
       "source": "Craigslist",
       "type": "standard rental",
@@ -859,17 +870,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
@@ -894,6 +894,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/5GvfySHiDnAPcGj7pnTimL"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
+      "price": "$3,700",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
       "source": "Craigslist",
       "type": "standard rental",
@@ -903,17 +914,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/pp8nXtjYWYgFZ7p3A9kZbB"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
@@ -1761,6 +1761,17 @@
       "neighborhood": "Nob Hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-steps-from-fidi/evVdQWqjpkewH2eQGkU4Bn"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
+      "price": "$4,140",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
@@ -1794,17 +1805,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/azZ3kas4hwcZoSu1TQAcf6"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
@@ -1829,6 +1829,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/hR7jJaoKqv6seA4Jii24P4"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
+      "price": "$4,140",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1860,17 +1871,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/azZ3kas4hwcZoSu1TQAcf6"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
@@ -1895,6 +1895,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/hR7jJaoKqv6seA4Jii24P4"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
+      "price": "$4,140",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1926,17 +1937,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/azZ3kas4hwcZoSu1TQAcf6"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
@@ -1961,6 +1961,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/hR7jJaoKqv6seA4Jii24P4"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
+      "price": "$4,140",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1992,17 +2003,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/azZ3kas4hwcZoSu1TQAcf6"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
@@ -2027,6 +2027,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/hR7jJaoKqv6seA4Jii24P4"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
+      "price": "$4,140",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2058,17 +2069,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/azZ3kas4hwcZoSu1TQAcf6"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/mjGz4oH3KPmdSXqnn67aX7"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
@@ -3193,7 +3193,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-top-floor1b1b-in-luxury/mXBcrVXDzgN6dT3chQQuSE"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California@Stockton/Beautiful Apt./View/W+D/Corner Unit/Near FIDI!",
@@ -3201,10 +3201,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California@Stockton/Beautiful Apt./View/W+D/Corner Unit/Near FIDI!",
@@ -3212,10 +3212,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California@Stockton/Beautiful Apt./View/W+D/Corner Unit/Near FIDI!",
@@ -3223,10 +3223,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California@Stockton/Beautiful Apt./View/W+D/Corner Unit/Near FIDI!",
@@ -3234,10 +3234,10 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California@Stockton/Beautiful Apt./View/W+D/Corner Unit/Near FIDI!",
@@ -3245,7 +3245,7 @@
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/1h5fEJKR3jEkmz15o97poU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/qLNJ81keW4oKTjQZJE3APK"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1br-1ba-nob-hill-in-unit/k1cJsp6gj3B4XM57ynTR86",
