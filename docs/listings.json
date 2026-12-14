@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-14 04:52 UTC",
-  "count": 305,
+  "last_updated": "2026-12-14 10:34 UTC",
+  "count": 210,
   "listings": [
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-room-with-private-bath/4Tz5jZsc6hT8RrNSY7AwFU",
@@ -113,59 +113,37 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-sunny-duboce-triangle/e6i9vAumtg81JBJj9kyu8Y"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X",
       "source": "Craigslist",
-      "type": "lease takeover / sublet",
-      "title": "3 wk sublet- Sunny Panoramic Castro 1BR, Dec 12  to Jan 2",
-      "price": "$150",
+      "type": "standard rental",
+      "title": "1 BD $2,100-New Plank Floor in Great Location!",
+      "price": "$2,100",
       "sqft": "n/a",
-      "neighborhood": "castro / upper market",
+      "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS"
+      "url": "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit",
       "source": "Craigslist",
-      "type": "lease takeover / sublet",
-      "title": "3 wk sublet- Sunny Panoramic Castro 1BR, Dec 12  to Jan 2",
-      "price": "$150",
+      "type": "standard rental",
+      "title": "HURRY 1 BD will not last long!",
+      "price": "$2,100",
       "sqft": "n/a",
-      "neighborhood": "castro / upper market",
+      "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS"
+      "url": "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG",
       "source": "Craigslist",
-      "type": "lease takeover / sublet",
-      "title": "3 wk sublet- Sunny Panoramic Castro 1BR, Dec 12  to Jan 2",
-      "price": "$150",
+      "type": "standard rental",
+      "title": "Attentive Friendly Staff, Elevators, Vinyl/Plank, Large Windows",
+      "price": "$2,100",
       "sqft": "n/a",
-      "neighborhood": "castro / upper market",
+      "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS",
-      "source": "Craigslist",
-      "type": "lease takeover / sublet",
-      "title": "3 wk sublet- Sunny Panoramic Castro 1BR, Dec 12  to Jan 2",
-      "price": "$150",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS",
-      "source": "Craigslist",
-      "type": "lease takeover / sublet",
-      "title": "3 wk sublet- Sunny Panoramic Castro 1BR, Dec 12  to Jan 2",
-      "price": "$150",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-wk-sublet-sunny-panoramic/5aRFKM3sLLQpE34ENkTmyS"
+      "url": "https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X",
@@ -201,15 +179,37 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Large Windows, Vertical Blinds, Stove/Oven, Courtesy Patrol",
+      "title": "1 BD $2,100-New Plank Floor in Great Location!",
       "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r"
+      "url": "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "HURRY 1 BD will not last long!",
+      "price": "$2,100",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Attentive Friendly Staff, Elevators, Vinyl/Plank, Large Windows",
+      "price": "$2,100",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X",
@@ -245,17 +245,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Large Windows, Vertical Blinds, Stove/Oven, Courtesy Patrol",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X",
       "source": "Craigslist",
       "type": "standard rental",
@@ -287,105 +276,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Large Windows, Vertical Blinds, Stove/Oven, Courtesy Patrol",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1 BD $2,100-New Plank Floor in Great Location!",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "HURRY 1 BD will not last long!",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Attentive Friendly Staff, Elevators, Vinyl/Plank, Large Windows",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Large Windows, Vertical Blinds, Stove/Oven, Courtesy Patrol",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1 BD $2,100-New Plank Floor in Great Location!",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/qDmCSNJScYu6skV5zkLK9X"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "HURRY 1 BD will not last long!",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/uc4YaJ5w2fKUejbRzsXyit"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Attentive Friendly Staff, Elevators, Vinyl/Plank, Large Windows",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-attentive-friendly-staff/wuGkjmyiy6Pbyxqp3VYaXG"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Large Windows, Vertical Blinds, Stove/Oven, Courtesy Patrol",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-large-windows-vertical/3wN3vYgDDMAo6b5iWYbP1r"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-whole-apartment-1b-1bath/4GwQHR8rhpmsk38rGUN19Z",
@@ -784,26 +674,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Updated 1BR/1BA Laundry In Unit Outdoor Access Pets OK",
+      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
       "price": "$3,700",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice St - 14",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP"
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
@@ -817,26 +696,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Updated 1BR/1BA Laundry In Unit Outdoor Access Pets OK",
+      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
       "price": "$3,700",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice St - 14",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP"
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
@@ -850,94 +718,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated 1BR/1BA Laundry In Unit Outdoor Access Pets OK",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice St - 14",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated 1BR/1BA Laundry In Unit Outdoor Access Pets OK",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice St - 14",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Nice Layout/W+D In Unit/Garden View/Nr. MUNI+BART",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-nice/9k1yXHMNTpQP1nTrAqKLRS"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated 1BR/1BA Laundry In Unit Outdoor Access Pets OK",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice St - 14",
-      "price": "$3,700",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joice-st-14/8z8nLt8xLdXm4aMwgCeMVP"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-market14th-st-sunny-1br/1RAxqbFQgGM6hUed49ahth",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1070,48 +850,26 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "1547 Clay St - 307",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Laundry In Unit! 1BR/1BA Dishwasher Pet Friendly",
+      "title": "1547 Clay@Larkin/Classic Nob Hill Apt./View/Near Cafes + Shops/Pets OK",
       "price": "$3,900",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Bright Top Floor 1BR/1BA Dishwasher Laundry On Site Pets OK",
+      "title": "1656 Leavenworth@Broadway/W+D In Unit/City View/Corner Unit/Pets OK",
       "price": "$3,900",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1656 Leavenworth St - 7",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU",
@@ -1136,48 +894,26 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "1547 Clay St - 307",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Laundry In Unit! 1BR/1BA Dishwasher Pet Friendly",
+      "title": "1547 Clay@Larkin/Classic Nob Hill Apt./View/Near Cafes + Shops/Pets OK",
       "price": "$3,900",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Bright Top Floor 1BR/1BA Dishwasher Laundry On Site Pets OK",
+      "title": "1656 Leavenworth@Broadway/W+D In Unit/City View/Corner Unit/Pets OK",
       "price": "$3,900",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1656 Leavenworth St - 7",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU",
@@ -1202,180 +938,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "1547 Clay St - 307",
-      "price": "$3,900",
+      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
+      "price": "$3,995",
       "sqft": "n/a",
-      "neighborhood": "Nob Hill",
+      "neighborhood": "potrero hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Laundry In Unit! 1BR/1BA Dishwasher Pet Friendly",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Bright Top Floor 1BR/1BA Dishwasher Laundry On Site Pets OK",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1656 Leavenworth St - 7",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1547 Clay@Larkin/Classic Nob Hill Apt./View/Near Cafes + Shops/Pets OK",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1656 Leavenworth@Broadway/W+D In Unit/City View/Corner Unit/Pets OK",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1547 Clay St - 307",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Laundry In Unit! 1BR/1BA Dishwasher Pet Friendly",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Bright Top Floor 1BR/1BA Dishwasher Laundry On Site Pets OK",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1656 Leavenworth St - 7",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1547 Clay@Larkin/Classic Nob Hill Apt./View/Near Cafes + Shops/Pets OK",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1547-claylarkin-classic/6ec9oQY2SjJXfkNrPLKmPU"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1656 Leavenworth@Broadway/W+D In Unit/City View/Corner Unit/Pets OK",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/mCfmPrY8xq6iPvpgC3rk3h"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1547 Clay St - 307",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1547-clay-st-307/khxQPLNmLZeAAqxx8p9g48"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Laundry In Unit! 1BR/1BA Dishwasher Pet Friendly",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-laundry-in-unit-1br-1ba/6odGbASa4NthKY5KPieo43"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Bright Top Floor 1BR/1BA Dishwasher Laundry On Site Pets OK",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1656 Leavenworth St - 7",
-      "price": "$3,900",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/fJ4wV7T1uRvEHujtkCGkFE"
+      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
@@ -1389,26 +960,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Lower Nob Hill/1035Sutter&Hyde/W/D in unit/Available Now!!",
+      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
       "price": "$3,995",
       "sqft": "n/a",
-      "neighborhood": "lower nob hill",
+      "neighborhood": "potrero hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI FROM LARGE LOWER NOB HILL 1BD 1BA WITH W/D IN UNIT",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "Lower Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
@@ -1422,28 +982,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Lower Nob Hill/1035Sutter&Hyde/W/D in unit/Available Now!!",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "lower nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI FROM LARGE LOWER NOB HILL 1BD 1BA WITH W/D IN UNIT",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "Lower Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1455,92 +993,59 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Lower Nob Hill/1035Sutter&Hyde/W/D in unit/Available Now!!",
-      "price": "$3,995",
+      "title": "Potrero Hill 1BR/1BA \u2013 Steps to 20th St Cafes, 10m Walk to Caltrain",
+      "price": "$4,000",
       "sqft": "n/a",
-      "neighborhood": "lower nob hill",
+      "neighborhood": "Potrero Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk"
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "WALK TO FIDI FROM LARGE LOWER NOB HILL 1BD 1BA WITH W/D IN UNIT",
-      "price": "$3,995",
+      "title": "Potrero Hill 1BR/1BA \u2013 Steps to 20th St Cafes, 10m Walk to Caltrain",
+      "price": "$4,000",
       "sqft": "n/a",
-      "neighborhood": "Lower Nob Hill",
+      "neighborhood": "Potrero Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
-      "price": "$3,995",
+      "title": "Potrero Hill 1BR/1BA \u2013 Steps to 20th St Cafes, 10m Walk to Caltrain",
+      "price": "$4,000",
       "sqft": "n/a",
-      "neighborhood": "potrero hill",
+      "neighborhood": "Potrero Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Lower Nob Hill/1035Sutter&Hyde/W/D in unit/Available Now!!",
-      "price": "$3,995",
+      "title": "Potrero Hill 1BR/1BA \u2013 Steps to 20th St Cafes, 10m Walk to Caltrain",
+      "price": "$4,000",
       "sqft": "n/a",
-      "neighborhood": "lower nob hill",
+      "neighborhood": "Potrero Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk"
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "WALK TO FIDI FROM LARGE LOWER NOB HILL 1BD 1BA WITH W/D IN UNIT",
-      "price": "$3,995",
+      "title": "Potrero Hill 1BR/1BA \u2013 Steps to 20th St Cafes, 10m Walk to Caltrain",
+      "price": "$4,000",
       "sqft": "n/a",
-      "neighborhood": "Lower Nob Hill",
+      "neighborhood": "Potrero Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Lower Nob Hill/1035Sutter&Hyde/W/D in unit/Available Now!!",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "lower nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/d7jMa4fePR28a48tsEL7uk"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "WALK TO FIDI FROM LARGE LOWER NOB HILL 1BD 1BA WITH W/D IN UNIT",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "Lower Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-hill-1br-1ba/wthQK4qo4dn4WGCrDTijUi"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-beautiful-castro-third/5AGxdtUSAqy8q8J5WxUAz8",
@@ -1598,59 +1103,37 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-castro-third/5AGxdtUSAqy8q8J5WxUAz8"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Nob Hill/665Pine&Stockton/W/D in unit/City Views/Coming Soon!!",
-      "price": "$4,095",
+      "title": "50 Joice@California/Great Unit/W+D/Skyline View/Nr. MUNI + BART!",
+      "price": "$4,140",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL"
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Nob Hill/665Pine&Stockton/W/D in unit/City Views/Coming Soon!!",
-      "price": "$4,095",
+      "title": "645 Stockton@California/Sweet 1BR/City View/Near BART + MUNI + Shops",
+      "price": "$4,140",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL"
+      "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Nob Hill/665Pine&Stockton/W/D in unit/City Views/Coming Soon!!",
-      "price": "$4,095",
+      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
+      "price": "$4,140",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Nob Hill/665Pine&Stockton/W/D in unit/City Views/Coming Soon!!",
-      "price": "$4,095",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Nob Hill/665Pine&Stockton/W/D in unit/City Views/Coming Soon!!",
-      "price": "$4,095",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-665pinestockton/21iH8BSLYb5zdrW62JoPpL"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY",
@@ -1686,37 +1169,37 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Updated Spacious 1BR/1BA Laundry In Unit Pet Friendly Nob Hill",
+      "title": "50 Joice@California/Great Unit/W+D/Skyline View/Nr. MUNI + BART!",
       "price": "$4,140",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR"
+      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Very Spacious 1BR/1BA Laundry In Building Pet Friendly",
+      "title": "645 Stockton@California/Sweet 1BR/City View/Near BART + MUNI + Shops",
       "price": "$4,140",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb"
+      "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "845 California St - 101",
+      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
       "price": "$4,140",
       "sqft": "n/a",
-      "neighborhood": "Nob Hill",
+      "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY",
@@ -1752,39 +1235,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated Spacious 1BR/1BA Laundry In Unit Pet Friendly Nob Hill",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious 1BR/1BA Laundry In Building Pet Friendly",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California St - 101",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1816,171 +1266,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated Spacious 1BR/1BA Laundry In Unit Pet Friendly Nob Hill",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious 1BR/1BA Laundry In Building Pet Friendly",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California St - 101",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Great Unit/W+D/Skyline View/Nr. MUNI + BART!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "645 Stockton@California/Sweet 1BR/City View/Near BART + MUNI + Shops",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated Spacious 1BR/1BA Laundry In Unit Pet Friendly Nob Hill",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious 1BR/1BA Laundry In Building Pet Friendly",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California St - 101",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "50 Joice@California/Great Unit/W+D/Skyline View/Nr. MUNI + BART!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-50-joicecalifornia-great/tLsMSYBqZbGEaAkFutc9iY"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "645 Stockton@California/Sweet 1BR/City View/Near BART + MUNI + Shops",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia/uGE6bka9WtoMJvfubGKWAg"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Beautiful Layout/W+D/Corner Unit/Near FIDI!",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/9FGe9Ey8iBn1Sv67zsSZB3"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated Spacious 1BR/1BA Laundry In Unit Pet Friendly Nob Hill",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-spacious-1br-1ba/6LhbqaSLLeT8yEyuK22stR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious 1BR/1BA Laundry In Building Pet Friendly",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-1br-1ba/aiMmdcRFiMZrP4zFRJ6yXb"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California St - 101",
-      "price": "$4,140",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/1HtWP8TmRvRVnmMwA8ToXN"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-top-floor-1br-on-bush-st/5E8QQdXBF6vxrdqRvQafYj",
@@ -2104,15 +1389,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
+      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
       "price": "$4,240",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx",
@@ -2126,15 +1411,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
+      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
       "price": "$4,240",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx",
@@ -2148,59 +1433,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
-      "price": "$4,240",
+      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
+      "price": "$4,340",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
-      "price": "$4,240",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
-      "price": "$4,240",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
-      "price": "$4,240",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/eqVQdeEN37MxFrGkMHtBWx"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
-      "price": "$4,240",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
+      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb",
@@ -2214,15 +1455,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
+      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
       "price": "$4,340",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1"
+      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb",
@@ -2236,17 +1477,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2256,61 +1486,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "814 California@Pratt/Charming 1BR/DW/Bay Windows/Near BART + MUNI!",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-814-californiapratt/pN5LzKZkTHVoxYLTuDezxb"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Spacious Updated 1BR/1BA Close To Fidi Laundry On Site Pets OK",
-      "price": "$4,340",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-spacious-updated-1br-1ba/wXNzgZvV5ScXh6SkiYsUJ1"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-fabulous-one-bedroom-with/bXuqaDd81pGzEd9LE863ND",
@@ -2434,26 +1609,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
+      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
       "price": "$4,400",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk",
@@ -2467,26 +1631,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
+      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
       "price": "$4,400",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk",
@@ -2500,94 +1653,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1401 Jones/Classic Style/Great Layout/Perfect Nob Hill Location/PetsOK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1401-jones-classic-style/24Hsgp1qW9sbSdeaaBeBVk"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/ctec3UDEj1ChC3FN18B8sF"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Very Spacious Updated 1BR/1BA Separated Kitchen Dishwasher Pets OK",
-      "price": "$4,400",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-very-spacious-updated-1br/7KXPVEud7hUzpXCiffMGCQ"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-coming-soon-steps-from/8efmaScPPQ5JTyY2Vrdefi",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2676,26 +1741,37 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-nice-1br/sqRRX5jXJ5SUnT6p9w2rYE",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Bright 1BR/1BA Laundry In Unit View! Dishwasher Pet Friendly",
+      "title": "400 Duboce@Church/Nice 1BR/Walk to Whole Foods + Duboce Park + MUNI",
+      "price": "$4,500",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-nice-1br/sqRRX5jXJ5SUnT6p9w2rYE"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia-wd/7mX2UpfTUzNpYWsGE1xvMF",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "645 Stockton@California/W+D In Unit/City View/Nr. BART + MUNI + Shops!",
       "price": "$4,500",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN"
+      "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia-wd/7mX2UpfTUzNpYWsGE1xvMF"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "645 Stockton St - 503",
+      "title": "400 Duboce@Church/Near Whole Foods + Safeway + Duboce Park + MUNI!",
       "price": "$4,500",
       "sqft": "n/a",
-      "neighborhood": "Nob Hill",
+      "neighborhood": "castro / upper market",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN"
+      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-nice-1br/sqRRX5jXJ5SUnT6p9w2rYE",
@@ -2731,28 +1807,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Bright 1BR/1BA Laundry In Unit View! Dishwasher Pet Friendly",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "645 Stockton St - 503",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-nice-1br/sqRRX5jXJ5SUnT6p9w2rYE",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2786,28 +1840,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Bright 1BR/1BA Laundry In Unit View! Dishwasher Pet Friendly",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "645 Stockton St - 503",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-nice-1br/sqRRX5jXJ5SUnT6p9w2rYE",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2839,138 +1871,6 @@
       "neighborhood": "castro / upper market",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Bright 1BR/1BA Laundry In Unit View! Dishwasher Pet Friendly",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "645 Stockton St - 503",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-nice-1br/sqRRX5jXJ5SUnT6p9w2rYE",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "400 Duboce@Church/Nice 1BR/Walk to Whole Foods + Duboce Park + MUNI",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-nice-1br/sqRRX5jXJ5SUnT6p9w2rYE"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia-wd/7mX2UpfTUzNpYWsGE1xvMF",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "645 Stockton@California/W+D In Unit/City View/Nr. BART + MUNI + Shops!",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stocktoncalifornia-wd/7mX2UpfTUzNpYWsGE1xvMF"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "400 Duboce@Church/Near Whole Foods + Safeway + Duboce Park + MUNI!",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-400-dubocechurch-near/f5At5AK3a5Rq8o7Vi4DvNA"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Bright 1BR/1BA Laundry In Unit View! Dishwasher Pet Friendly",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bright-1br-1ba-laundry-in/uqJZquaGFmAgSXkwShhmjN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "645 Stockton St - 503",
-      "price": "$4,500",
-      "sqft": "n/a",
-      "neighborhood": "Nob Hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-645-stockton-st-503/kL1KgBQuyeCPngY17rz6cN"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "First floor 2-br, private garden, coin-op laundry - 1",
-      "price": "$4,550",
-      "sqft": "n/a",
-      "neighborhood": "lower nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "First floor 2-br, private garden, coin-op laundry - 1",
-      "price": "$4,550",
-      "sqft": "n/a",
-      "neighborhood": "lower nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "First floor 2-br, private garden, coin-op laundry - 1",
-      "price": "$4,550",
-      "sqft": "n/a",
-      "neighborhood": "lower nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "First floor 2-br, private garden, coin-op laundry - 1",
-      "price": "$4,550",
-      "sqft": "n/a",
-      "neighborhood": "lower nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "First floor 2-br, private garden, coin-op laundry - 1",
-      "price": "$4,550",
-      "sqft": "n/a",
-      "neighborhood": "lower nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-first-floor-br-private/vKyttALzSDt29PmizNA8iR"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-freshly-painted-clean-one/58Ra5uvZPsd8RBWBUa9PKy",
@@ -3356,6 +2256,61 @@
       "neighborhood": "lower nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-sf-city-view-br-sublet/oS99FUSQd4FiysE2i71Bpt"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Potrero North Slope 2BR/2BA \u2013 Top-Floor Views + Private Deck + Garage",
+      "price": "$5,000",
+      "sqft": "n/a",
+      "neighborhood": "Potrero Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Potrero North Slope 2BR/2BA \u2013 Top-Floor Views + Private Deck + Garage",
+      "price": "$5,000",
+      "sqft": "n/a",
+      "neighborhood": "Potrero Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Potrero North Slope 2BR/2BA \u2013 Top-Floor Views + Private Deck + Garage",
+      "price": "$5,000",
+      "sqft": "n/a",
+      "neighborhood": "Potrero Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Potrero North Slope 2BR/2BA \u2013 Top-Floor Views + Private Deck + Garage",
+      "price": "$5,000",
+      "sqft": "n/a",
+      "neighborhood": "Potrero Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Potrero North Slope 2BR/2BA \u2013 Top-Floor Views + Private Deck + Garage",
+      "price": "$5,000",
+      "sqft": "n/a",
+      "neighborhood": "Potrero Hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-potrero-north-slope-2br/sPb8MH1oGiz6EqRn9sBXyS"
     }
   ]
 }
