@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-15 11:14 UTC",
+  "last_updated": "2026-12-15 16:33 UTC",
   "count": 315,
   "listings": [
     {
@@ -1378,6 +1378,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
+      "price": "$3,995",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-one/mwyPqTu9Pq4Mg4oiYzQ4D2",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1398,17 +1409,6 @@
       "neighborhood": "lower nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/9vnAdHsrP8aCCZ9LMxQiRA"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
@@ -1422,6 +1422,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
+      "price": "$3,995",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-one/mwyPqTu9Pq4Mg4oiYzQ4D2",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1442,17 +1453,6 @@
       "neighborhood": "lower nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/9vnAdHsrP8aCCZ9LMxQiRA"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
@@ -1466,6 +1466,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
+      "price": "$3,995",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-one/mwyPqTu9Pq4Mg4oiYzQ4D2",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1486,17 +1497,6 @@
       "neighborhood": "lower nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/9vnAdHsrP8aCCZ9LMxQiRA"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
@@ -1510,6 +1510,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
+      "price": "$3,995",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-one/mwyPqTu9Pq4Mg4oiYzQ4D2",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1530,17 +1541,6 @@
       "neighborhood": "lower nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/9vnAdHsrP8aCCZ9LMxQiRA"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
@@ -1554,6 +1554,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
+      "price": "$3,995",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/r5cWj14zHdkpiFU6LugAQc"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bright-top-floor-one/mwyPqTu9Pq4Mg4oiYzQ4D2",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1574,17 +1585,6 @@
       "neighborhood": "lower nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-lower-nob-hill/9vnAdHsrP8aCCZ9LMxQiRA"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Newly Renovated South-Facing Apt near SF General & Hwy 101 *VIDEO TOUR",
-      "price": "$3,995",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/virmnjNsW7N3xp5NxPXxdL"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-walk-to-fidi-from-large/itddevyzsR97qVxZBbLXiz",
