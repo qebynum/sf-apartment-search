@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-18 18:41 UTC",
-  "count": 335,
+  "last_updated": "2026-12-19 01:57 UTC",
+  "count": 330,
   "listings": [
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-room-with-private-bath/4Tz5jZsc6hT8RrNSY7AwFU",
@@ -223,59 +223,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-affordable-bedroom/cKuSvqyS7q69mZPoMfymRy"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "1 BD $2,100-New Plank Floor in Great Location!",
+      "title": "Accepting Section 8!",
       "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/3kNUFbfNttiWcC7vkVKDJ8",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "HURRY 1 BD will not last long!",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/3kNUFbfNttiWcC7vkVKDJ8"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "1 BD Only $2,100 in Prime Location",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Shower/Tub Combo, Attentive Friendly Staff, Elevators, Heating",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Garbage Disposal, Fridge, Attentive Friendly Staff, Heating",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx"
+      "url": "https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs",
@@ -311,26 +267,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Shower/Tub Combo, Attentive Friendly Staff, Elevators, Heating",
+      "title": "Accepting Section 8!",
       "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Garbage Disposal, Fridge, Attentive Friendly Staff, Heating",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx"
+      "url": "https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs",
@@ -366,26 +311,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Shower/Tub Combo, Attentive Friendly Staff, Elevators, Heating",
+      "title": "Accepting Section 8!",
       "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Garbage Disposal, Fridge, Attentive Friendly Staff, Heating",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx"
+      "url": "https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs",
@@ -421,26 +355,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Shower/Tub Combo, Attentive Friendly Staff, Elevators, Heating",
+      "title": "Accepting Section 8!",
       "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Garbage Disposal, Fridge, Attentive Friendly Staff, Heating",
-      "price": "$2,100",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx"
+      "url": "https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs",
@@ -476,81 +399,48 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Shower/Tub Combo, Attentive Friendly Staff, Elevators, Heating",
+      "title": "Accepting Section 8!",
       "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-shower-tub-combo/i9vbKViRA9xudJxnFpBKEf"
+      "url": "https://www.craigslist.org/view/d/san-francisco-accepting-section/7jm7SSeiJ7eFeLdQMZSi26"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Garbage Disposal, Fridge, Attentive Friendly Staff, Heating",
+      "title": "1 BD $2,100-New Plank Floor in Great Location!",
       "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-garbage-disposal-fridge/xvwptwKZbPTMDqokZPLDUx"
+      "url": "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/9HWW1mFcxsMxYgVLZ3jzLs"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/3kNUFbfNttiWcC7vkVKDJ8",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Renovated 1BR\\1BA Apartments in Nob Hill",
-      "price": "$2,295",
+      "title": "HURRY 1 BD will not last long!",
+      "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps"
+      "url": "https://www.craigslist.org/view/d/san-francisco-hurry-bd-will-not-last/3kNUFbfNttiWcC7vkVKDJ8"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Renovated 1BR\\1BA Apartments in Nob Hill",
-      "price": "$2,295",
+      "title": "1 BD Only $2,100 in Prime Location",
+      "price": "$2,100",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Renovated 1BR\\1BA Apartments in Nob Hill",
-      "price": "$2,295",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Renovated 1BR\\1BA Apartments in Nob Hill",
-      "price": "$2,295",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Renovated 1BR\\1BA Apartments in Nob Hill",
-      "price": "$2,295",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-renovated-1br1ba/1vhN4DfSYUfcrxkcZZijps"
+      "url": "https://www.craigslist.org/view/d/san-francisco-bd-only-2100-in-prime/anmNuQDnrgmh924Xpp3QrH"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-bd-ba-apartment-air/3HnuaVqYy8VVUW9eosXEJH",
@@ -3301,6 +3191,17 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/dfG2rmQaBsW5CG7gm2QSXr"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
+      "price": "$4,750",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
@@ -3314,15 +3215,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Sleek Modern Top Floor Two Bedroom Condo",
+      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
       "price": "$4,750",
       "sqft": "n/a",
-      "neighborhood": "nob hill",
+      "neighborhood": "potrero hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
+      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
@@ -3336,6 +3237,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
+      "price": "$4,750",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
       "source": "Craigslist",
       "type": "standard rental",
@@ -3345,6 +3257,39 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
+      "price": "$4,750",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Sleek Modern Top Floor Two Bedroom Condo",
+      "price": "$4,750",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
+      "price": "$4,750",
+      "sqft": "n/a",
+      "neighborhood": "potrero hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
