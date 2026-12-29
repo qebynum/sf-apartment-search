@@ -1,61 +1,17 @@
 {
-  "last_updated": "2026-12-29 04:35 UTC",
-  "count": 290,
+  "last_updated": "2026-12-29 21:05 UTC",
+  "count": 295,
   "listings": [
     {
-      "id": "cl-https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "## Beautiful 1-bed, 1-bath home for rent!",
-      "price": "$1,100",
+      "title": "** $1800/mth Beautiful, Bright, second Floor furnished apt, SAFE Neighborhood",
+      "price": "$1,800",
       "sqft": "n/a",
-      "neighborhood": "hayward / castro valley",
+      "neighborhood": "Nob hill, San Francisco, CA",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "## Beautiful 1-bed, 1-bath home for rent!",
-      "price": "$1,100",
-      "sqft": "n/a",
-      "neighborhood": "hayward / castro valley",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "## Beautiful 1-bed, 1-bath home for rent!",
-      "price": "$1,100",
-      "sqft": "n/a",
-      "neighborhood": "hayward / castro valley",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "## Beautiful 1-bed, 1-bath home for rent!",
-      "price": "$1,100",
-      "sqft": "n/a",
-      "neighborhood": "hayward / castro valley",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "## Beautiful 1-bed, 1-bath home for rent!",
-      "price": "$1,100",
-      "sqft": "n/a",
-      "neighborhood": "hayward / castro valley",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/hayward-beautiful-bed-bath-home-for-rent/cYs7CodSDiLfEmQfLyWVGC"
+      "url": "https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH",
@@ -69,15 +25,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "$1800/mth Beautiful, Bright, second Floor furnished apt, SAFE Neighborhood",
+      "title": "** $1800/mth Beautiful, Bright, second Floor furnished apt, SAFE Neighborhood",
       "price": "$1,800",
       "sqft": "n/a",
       "neighborhood": "Nob hill, San Francisco, CA",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH"
+      "url": "https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH",
@@ -91,6 +47,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "** $1800/mth Beautiful, Bright, second Floor furnished apt, SAFE Neighborhood",
+      "price": "$1,800",
+      "sqft": "n/a",
+      "neighborhood": "Nob hill, San Francisco, CA",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH",
       "source": "Craigslist",
       "type": "standard rental",
@@ -100,6 +67,39 @@
       "neighborhood": "Nob hill, San Francisco, CA",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "** $1800/mth Beautiful, Bright, second Floor furnished apt, SAFE Neighborhood",
+      "price": "$1,800",
+      "sqft": "n/a",
+      "neighborhood": "Nob hill, San Francisco, CA",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "$1800/mth Beautiful, Bright, second Floor furnished apt, SAFE Neighborhood",
+      "price": "$1,800",
+      "sqft": "n/a",
+      "neighborhood": "Nob hill, San Francisco, CA",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "** $1800/mth Beautiful, Bright, second Floor furnished apt, SAFE Neighborhood",
+      "price": "$1,800",
+      "sqft": "n/a",
+      "neighborhood": "Nob hill, San Francisco, CA",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1800-mth-beautiful-bright/3rWWPubeqaYCANUcFNKAZH",
@@ -223,61 +223,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bd-2100-new-plank-floor/ieDnZwaaiW9EeHEU1X6DPv"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Two to Three Month Rental in Castro Condo",
-      "price": "$3,000",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Two to Three Month Rental in Castro Condo",
-      "price": "$3,000",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Two to Three Month Rental in Castro Condo",
-      "price": "$3,000",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Two to Three Month Rental in Castro Condo",
-      "price": "$3,000",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Two to Three Month Rental in Castro Condo",
-      "price": "$3,000",
-      "sqft": "n/a",
-      "neighborhood": "castro / upper market",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-downtown-steps-to-muni/dAdNa6FeA96wt5r1qMi1Es",
       "source": "Craigslist",
       "type": "standard rental",
@@ -331,6 +276,72 @@
       "neighborhood": "Lower Nob Hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-downtown-steps-to-muni/dAdNa6FeA96wt5r1qMi1Es"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Two to Three Month Rental in Castro Condo",
+      "price": "$3,100",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Two to Three Month Rental in Castro Condo",
+      "price": "$3,100",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Two to Three Month Rental in Castro Condo",
+      "price": "$3,100",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Two to Three Month Rental in Castro Condo",
+      "price": "$3,100",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Two to Three Month Rental in Castro Condo",
+      "price": "$3,100",
+      "sqft": "n/a",
+      "neighborhood": "castro / upper market",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-two-to-three-month-rental/iP6MXSf354rbgZMMSaki9p"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Stylish 2-bedroom, 2-bath Apartment in Nob Hill",
+      "price": "$3,295",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR",
@@ -344,15 +355,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Classic Nob Hill Living! 1BR with Elevator & Shared Laundry",
+      "title": "Stylish 2-bedroom, 2-bath Apartment in Nob Hill",
       "price": "$3,295",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR"
+      "url": "https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR",
@@ -366,6 +377,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Stylish 2-bedroom, 2-bath Apartment in Nob Hill",
+      "price": "$3,295",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR",
       "source": "Craigslist",
       "type": "standard rental",
@@ -375,6 +397,39 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Stylish 2-bedroom, 2-bath Apartment in Nob Hill",
+      "price": "$3,295",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Classic Nob Hill Living! 1BR with Elevator & Shared Laundry",
+      "price": "$3,295",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Stylish 2-bedroom, 2-bath Apartment in Nob Hill",
+      "price": "$3,295",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-stylish-bedroom-bath/vL34RKrUmemezRbfWtmGBc"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR",
@@ -553,7 +608,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-one/cLGiPUzhNyrDZm7QzgBzFn"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "1656 Leavenworth St - 7",
@@ -561,7 +616,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/cnBZ2g6btTG7fV1bCGcbjp",
@@ -597,7 +652,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "1656 Leavenworth St - 7",
@@ -605,7 +660,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/cnBZ2g6btTG7fV1bCGcbjp",
@@ -641,7 +696,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "1656 Leavenworth St - 7",
@@ -649,7 +704,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/cnBZ2g6btTG7fV1bCGcbjp",
@@ -685,7 +740,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "1656 Leavenworth St - 7",
@@ -693,7 +748,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/cnBZ2g6btTG7fV1bCGcbjp",
@@ -729,7 +784,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "1656 Leavenworth St - 7",
@@ -737,7 +792,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/sL9ddHBJpbVt3dVVct5iFU"
+      "url": "https://www.craigslist.org/view/d/san-francisco-1656-leavenworth-st/4G8CWGsiZNK3ReDhZ7PgGk"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-1656-leavenworthbroadway/cnBZ2g6btTG7fV1bCGcbjp",
@@ -773,7 +828,7 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-bright-top-floor-1br-1ba/bCcuWxa9gTNCgKDpEFjoTz"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California St - 101",
@@ -781,10 +836,10 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California St - 101",
@@ -792,10 +847,10 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California St - 101",
@@ -803,10 +858,10 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California St - 101",
@@ -814,10 +869,10 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf",
       "source": "Craigslist",
       "type": "standard rental",
       "title": "845 California St - 101",
@@ -825,7 +880,7 @@
       "sqft": "n/a",
       "neighborhood": "Nob Hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/cDwcb7oTzwaXfPmLFkRR4Q"
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-california-st-101/rVMzEodemNkftNz6Fi4Unf"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-newly-renovated-south/mtWborNY7DZGch5rTvNVL7",
