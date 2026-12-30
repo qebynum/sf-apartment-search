@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-29 21:05 UTC",
-  "count": 295,
+  "last_updated": "2026-12-30 03:20 UTC",
+  "count": 290,
   "listings": [
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-mth-beautiful-bright/mPQfc4nikxLjS9atnaNh5X",
@@ -443,61 +443,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-classic-nob-hill-living/vfRb7vG4tVDqSFy9VQcuaR"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Nob Hill 1BR Apartment Near Union Square | Shared Laundry | Pets OK!",
-      "price": "$3,495",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Nob Hill 1BR Apartment Near Union Square | Shared Laundry | Pets OK!",
-      "price": "$3,495",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Nob Hill 1BR Apartment Near Union Square | Shared Laundry | Pets OK!",
-      "price": "$3,495",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Nob Hill 1BR Apartment Near Union Square | Shared Laundry | Pets OK!",
-      "price": "$3,495",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Nob Hill 1BR Apartment Near Union Square | Shared Laundry | Pets OK!",
-      "price": "$3,495",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-nob-hill-1br-apartment/5XmJS3PYiGAJuivngSfLLY"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-1ba-laundry/gRi8dftFmdnnP7ZkUYQweN",
       "source": "Craigslist",
       "type": "standard rental",
@@ -991,6 +936,17 @@
       "neighborhood": "lower nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-1br-lower-nob-hill/hnj67Ao8sfmq6EtnXSUwA4"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Start 2027 off Right with a Jr.1x1 in Nob Hill!",
+      "price": "$4,000",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU",
@@ -1015,26 +971,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-2nd-floor-junior-bed-for/pcMGaNJ6sw339gzfQk1RbX"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Beautiful Jr.1x1 for Feb! Call for Details!",
+      "title": "Start 2027 off Right with a Jr.1x1 in Nob Hill!",
       "price": "$4,000",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-2nd-floor-junior-bed-for/pcMGaNJ6sw339gzfQk1RbX",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "2nd Floor Junior 1-Bed for Feb! Pre-Lease Today!",
-      "price": "$4,000",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-2nd-floor-junior-bed-for/pcMGaNJ6sw339gzfQk1RbX"
+      "url": "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU",
@@ -1059,6 +1004,17 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-2nd-floor-junior-bed-for/pcMGaNJ6sw339gzfQk1RbX"
     },
     {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Start 2027 off Right with a Jr.1x1 in Nob Hill!",
+      "price": "$4,000",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J"
+    },
+    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU",
       "source": "Craigslist",
       "type": "standard rental",
@@ -1079,6 +1035,50 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-2nd-floor-junior-bed-for/pcMGaNJ6sw339gzfQk1RbX"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Start 2027 off Right with a Jr.1x1 in Nob Hill!",
+      "price": "$4,000",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Beautiful Jr.1x1 for Feb! Call for Details!",
+      "price": "$4,000",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-2nd-floor-junior-bed-for/pcMGaNJ6sw339gzfQk1RbX",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "2nd Floor Junior 1-Bed for Feb! Pre-Lease Today!",
+      "price": "$4,000",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-2nd-floor-junior-bed-for/pcMGaNJ6sw339gzfQk1RbX"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Start 2027 off Right with a Jr.1x1 in Nob Hill!",
+      "price": "$4,000",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-start-2027-off-right-with/jXt9RxNAKfeFdWoijVaT1J"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-beautiful-jr1x1-for-feb/gxo2DF7MGEe5xFB6uEkaVU",
@@ -2819,15 +2819,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
+      "title": "Sleek Modern Top Floor Two Bedroom Condo",
       "price": "$4,750",
       "sqft": "n/a",
-      "neighborhood": "potrero hill",
+      "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
+      "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
@@ -2841,17 +2841,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
-      "price": "$4,750",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2863,17 +2852,6 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
-      "price": "$4,750",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
-    },
-    {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
       "source": "Craigslist",
       "type": "standard rental",
@@ -2883,39 +2861,6 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
-      "price": "$4,750",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Sleek Modern Top Floor Two Bedroom Condo",
-      "price": "$4,750",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-sleek-modern-top-floor/781ZpAFBP7g1uV69DuJ3Kn"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "Sunny, modern loft w HUGE private patio, EV charging, garage",
-      "price": "$4,750",
-      "sqft": "n/a",
-      "neighborhood": "potrero hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-sunny-modern-loft-huge/qm4fZStTqMXzbwtYkpawRT"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-coming-soon-walk-to-fidi/48LE834HoLSPQj4e3n5YXg",
