@@ -1,6 +1,6 @@
 {
-  "last_updated": "2027-01-01 03:38 UTC",
-  "count": 265,
+  "last_updated": "2027-01-01 21:12 UTC",
+  "count": 270,
   "listings": [
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-section-accepted/mA3vjpunC9pjwKirPNp4ps",
@@ -1345,26 +1345,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
+      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
       "price": "$4,240",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Nice 1BR/Classic Layout/W+D In Unit/Near FIDI!",
-      "price": "$4,240",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A"
+      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h",
@@ -1389,26 +1378,15 @@
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A"
     },
     {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h",
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
       "source": "Craigslist",
       "type": "standard rental",
-      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
+      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
       "price": "$4,240",
       "sqft": "n/a",
       "neighborhood": "nob hill",
       "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h"
-    },
-    {
-      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A",
-      "source": "Craigslist",
-      "type": "standard rental",
-      "title": "845 California@Stockton/Nice 1BR/Classic Layout/W+D In Unit/Near FIDI!",
-      "price": "$4,240",
-      "sqft": "n/a",
-      "neighborhood": "nob hill",
-      "posted": "n/a",
-      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A"
+      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h",
@@ -1431,6 +1409,83 @@
       "neighborhood": "nob hill",
       "posted": "n/a",
       "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
+      "price": "$4,240",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
+      "price": "$4,240",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Nice 1BR/Classic Layout/W+D In Unit/Near FIDI!",
+      "price": "$4,240",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
+      "price": "$4,240",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Sweet 1BR/Classic Layout/W+D In Unit/Near FIDI",
+      "price": "$4,240",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/8FYRkUzRNUZnB6Jqbc223h"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "845 California@Stockton/Nice 1BR/Classic Layout/W+D In Unit/Near FIDI!",
+      "price": "$4,240",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-845-californiastockton/n91Qqcd6KDqofX2wEddE5A"
+    },
+    {
+      "id": "cl-https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm",
+      "source": "Craigslist",
+      "type": "standard rental",
+      "title": "Updated 1BR/BA Laundry In Unit Pet Friendly Close To FiDi",
+      "price": "$4,240",
+      "sqft": "n/a",
+      "neighborhood": "nob hill",
+      "posted": "n/a",
+      "url": "https://www.craigslist.org/view/d/san-francisco-updated-1br-ba-laundry-in/4YCJ2K5X9TJ8oyaacG51dm"
     },
     {
       "id": "cl-https://www.craigslist.org/view/d/san-francisco-814-californiapratt/7CLs5st8f4FXLZvU3cUdUd",
